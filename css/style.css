@@ -1,0 +1,109 @@
+/* Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body Styling */
+
+body {
+    background-color: #0b1220;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header */
+
+header {
+    background-color: #111c30;
+    padding: 20px 40px;
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/* Navigation Links */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #22c55e;
+}
+
+
+/* Main Content */
+
+main {
+    padding: 30px 40px;
+}
+
+
+/* Hero Section */
+
+#home {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#home h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin-bottom: 12px;
+    color: #b0bec5;
+}
+
+
+/* Other Sections */
+
+main section:not(#home) {
+    background-color: #111c30;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+main section h2 {
+    margin-bottom: 20px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #111c30;
+    color: #b0bec5;
+}
