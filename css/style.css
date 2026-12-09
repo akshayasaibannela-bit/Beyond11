@@ -97,7 +97,60 @@ main section:not(#home) {
 main section h2 {
     margin-bottom: 20px;
 }
+/* Match Container */
 
+.match-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* Match Card */
+
+.match-card {
+    background-color: #1b2940;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #2d3c55;
+}
+
+
+/* Match Header */
+
+.match-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    color: #b0bec5;
+}
+
+
+/* Live Status */
+
+.live-status {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+
+/* Team Information */
+
+.team {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+/* Match Information */
+
+.match-info {
+    border-top: 1px solid #394960;
+    padding-top: 15px;
+    color: #22c55e;
+}
 
 /* Footer */
 
