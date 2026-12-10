@@ -152,6 +152,18 @@ main section h2 {
     color: #22c55e;
 }
 
+.upcoming-status {
+    color: #60a5fa;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#upcoming {
+    margin-top: 40px;
+}
+
+
+
 /* Footer */
 
 footer {
