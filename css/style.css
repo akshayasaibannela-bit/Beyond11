@@ -161,7 +161,14 @@ main section h2 {
 #upcoming {
     margin-top: 40px;
 }
-
+.result-status {
+    color: #f87171;
+    font-weight: bold;
+    font-size: 14px;
+}
+#results {
+    margin-top: 40px;
+}
 
 
 /* Footer */
